@@ -1,2 +1,2 @@
-League,Status,Checked_At_UTC
-WNBL,NO_WATCHLIST_CANDIDATES,2026-11-28 20:15:37 UTC
+League,Game_ID,Game_Date,Game,Home_Team,Away_Team,Bookmaker,Market,Market_Key,Selection,Side,Line,Price,Model_Probability,Market_Probability,Estimated_Probability,Push_Probability,Raw_EV,Expected_Return,Quote_Time_UTC,Observed_At_UTC,Minimum_Price,Forecast_Time_UTC,Source_URL
+WNBL,69ee36b5-7351-11f1-816d-2d08c8a91f99,2026-11-29,bendigo spirit at southside flyers,southside flyers,bendigo spirit,sportsbet,Full spreads,spreads,Southside Flyers W 8.5,1,8.5,1.8,0.630716108822931,0.5135135135135135,0.5721148111682223,0,0.13528899588127596,0.029806660102800198,2026-11-28 22:01:04 UTC,2026-11-28 22:01:04 UTC,1.8003379389825709,2026-11-28 22:00:04 UTC,https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-bendigo-spirit-w-11219758
