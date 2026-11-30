@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 03:10:28",
+  "generatedAt": "2026-12-01 03:11:43",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -18050,9 +18050,9 @@
       "model": "RLWC Men upcoming projections",
       "sport": "RLWC Men",
       "extension": "csv",
-      "modified": "2026-11-30 03:14:46",
+      "modified": "2026-12-01 03:11:40",
       "size": 917,
-      "fileUrl": "/files/RLWC_Men_upcoming_projections.csv?v=1795968886-917",
+      "fileUrl": "/files/RLWC_Men_upcoming_projections.csv?v=1796055100-917",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -18120,9 +18120,9 @@
       "model": "RLWC Women upcoming projections",
       "sport": "RLWC Women",
       "extension": "csv",
-      "modified": "2026-11-30 03:14:46",
+      "modified": "2026-12-01 03:11:40",
       "size": 917,
-      "fileUrl": "/files/RLWC_Women_upcoming_projections.csv?v=1795968886-917",
+      "fileUrl": "/files/RLWC_Women_upcoming_projections.csv?v=1796055100-917",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
