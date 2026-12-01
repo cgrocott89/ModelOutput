@@ -1,2 +1,2 @@
-League,Game_ID,Game_Date,Game,Home_Team,Away_Team,Bookmaker,Market,Market_Key,Selection,Side,Line,Price,Model_Probability,Market_Probability,Estimated_Probability,Push_Probability,Raw_EV,Expected_Return,Quote_Time_UTC,Observed_At_UTC,Minimum_Price,Forecast_Time_UTC,Source_URL
-WNBL,69f6a692-7351-11f1-ac10-e93d858dba63,2026-12-01,townsville fire at geelong venom,geelong venom,townsville fire,sportsbet,Full spreads,spreads,Geelong United W 11.5,1,11.5,1.9,0.5794314101231016,0.4864864864864864,0.5329589483047941,0,0.10091967923389311,0.012622001779108771,2026-11-30 20:15:52 UTC,2026-11-30 20:15:52 UTC,1.9326066356070506,2026-11-30 20:15:03 UTC,https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/geelong-united-w-v-townsville-fire-w-11226109
+League,Status,Checked_At_UTC
+WNBL,NO_WATCHLIST_CANDIDATES,2026-12-01 02:00:29 UTC
