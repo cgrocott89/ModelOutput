@@ -1,2 +1,2 @@
-League,Status,Checked_At_UTC
-WNBL,NO_WATCHLIST_CANDIDATES,2026-12-01 16:02:19 UTC
+League,Game_ID,Game_Date,Game,Home_Team,Away_Team,Bookmaker,Market,Market_Key,Selection,Side,Line,Price,Model_Probability,Market_Probability,Estimated_Probability,Push_Probability,Raw_EV,Expected_Return,Quote_Time_UTC,Observed_At_UTC,Minimum_Price,Forecast_Time_UTC,Source_URL
+WNBL,69f7952f-7351-11f1-bb8f-53a2ccab0b2a,2026-12-03,southside flyers at adelaide lightning,adelaide lightning,southside flyers,sportsbet,Full spreads,spreads,Adelaide Lightning W -5.5,1,-5.5,1.72,0.645637963225874,0.5376344086021505,0.5916361859140122,0,0.11049729674850317,0.01761423977210108,2026-12-01 20:15:47 UTC,2026-12-01 20:15:47 UTC,1.7409347577494172,2026-12-01 20:15:03 UTC,https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/adelaide-lightning-w-v-southside-flyers-w-11233946
