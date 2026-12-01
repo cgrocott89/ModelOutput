@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 03:02:43",
+  "generatedAt": "2026-12-02 03:11:40",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -8,9 +8,9 @@
       "model": "A-Leagues upcoming projections",
       "sport": "A-Leagues",
       "extension": "xlsx",
-      "modified": "2026-12-01 03:06:34",
-      "size": 8398,
-      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796054794-8398",
+      "modified": "2026-12-02 03:09:47",
+      "size": 8399,
+      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796141387-8399",
       "sheets": [
         "Projections"
       ],
@@ -133,9 +133,9 @@
       "model": "International Netball upcoming projections",
       "sport": "International Netball",
       "extension": "csv",
-      "modified": "2026-12-01 03:08:22",
-      "size": 4690,
-      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796054902-4690",
+      "modified": "2026-12-02 03:11:35",
+      "size": 3328,
+      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796141495-3328",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -150,42 +150,18 @@
         "Prior Matches (H/A)",
         "Cold Start"
       ],
-      "rowCount": 6,
+      "rowCount": 4,
       "rows": [
-        {
-          "Date": "2026-12-01",
-          "Start": "2026-12-01 20:00:00 AEDT",
-          "Competition": "Nations Cup",
-          "Home": "Malaysia",
-          "Away": "Singapore Invitational",
-          "Projected Home Line": -3.9,
-          "Projected Total": 98.4,
-          "Projected Score": "51.2 - 47.3",
-          "Prior Matches (H/A)": "40 / 26",
-          "Cold Start": "No"
-        },
-        {
-          "Date": "2026-12-01",
-          "Start": "2026-12-01 22:00:00 AEDT",
-          "Competition": "Nations Cup",
-          "Home": "Samoa",
-          "Away": "Singapore",
-          "Projected Home Line": -16.4,
-          "Projected Total": 108.3,
-          "Projected Score": "62.3 - 46",
-          "Prior Matches (H/A)": "25 / 71",
-          "Cold Start": "No"
-        },
         {
           "Date": "2026-12-02",
           "Start": "2026-12-02 20:00:00 AEDT",
           "Competition": "Nations Cup",
           "Home": "Malaysia",
           "Away": "United Arab Emirates",
-          "Projected Home Line": 5.3,
-          "Projected Total": 107.9,
-          "Projected Score": "51.3 - 56.6",
-          "Prior Matches (H/A)": "40 / 8",
+          "Projected Home Line": 5.2,
+          "Projected Total": 108,
+          "Projected Score": "51.4 - 56.6",
+          "Prior Matches (H/A)": "41 / 8",
           "Cold Start": "No"
         },
         {
@@ -194,10 +170,10 @@
           "Competition": "Nations Cup",
           "Home": "Singapore",
           "Away": "Singapore Invitational",
-          "Projected Home Line": -18.5,
-          "Projected Total": 97.1,
-          "Projected Score": "57.8 - 39.3",
-          "Prior Matches (H/A)": "71 / 26",
+          "Projected Home Line": -18.4,
+          "Projected Total": 98.6,
+          "Projected Score": "58.5 - 40.1",
+          "Prior Matches (H/A)": "72 / 27",
           "Cold Start": "No"
         },
         {
@@ -206,10 +182,10 @@
           "Competition": "Nations Cup",
           "Home": "United Arab Emirates",
           "Away": "Samoa",
-          "Projected Home Line": 25.7,
-          "Projected Total": 107.4,
-          "Projected Score": "40.9 - 66.6",
-          "Prior Matches (H/A)": "8 / 25",
+          "Projected Home Line": 26.1,
+          "Projected Total": 108.6,
+          "Projected Score": "41.2 - 67.3",
+          "Prior Matches (H/A)": "8 / 26",
           "Cold Start": "No"
         },
         {
@@ -218,10 +194,10 @@
           "Competition": "Nations Cup",
           "Home": "Singapore",
           "Away": "Malaysia",
-          "Projected Home Line": -14.7,
-          "Projected Total": 108.8,
-          "Projected Score": "61.7 - 47.1",
-          "Prior Matches (H/A)": "71 / 40",
+          "Projected Home Line": -14.4,
+          "Projected Total": 110,
+          "Projected Score": "62.2 - 47.8",
+          "Prior Matches (H/A)": "72 / 41",
           "Cold Start": "No"
         }
       ]
