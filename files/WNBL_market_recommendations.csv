@@ -1,2 +1,2 @@
-League,Status,Checked_At_UTC
-WNBL,NO_POSITIVE_EDGE_AT_THRESHOLD,2026-12-01 20:15:47 UTC
+League,Game_ID,Game_Date,Game,Home_Team,Away_Team,Bookmaker,Market,Market_Key,Selection,Side,Line,Price,Model_Probability,Market_Probability,Estimated_Probability,Push_Probability,Raw_EV,Expected_Return,Quote_Time_UTC,Observed_At_UTC,Minimum_Price,Forecast_Time_UTC,Source_URL,Confidence,Stake_Units
+WNBL,69f073b3-7351-11f1-ad4d-d176fdac4a1f,2026-12-04,bendigo spirit at uc capitals,uc capitals,bendigo spirit,sportsbet,Full h2h,h2h,Canberra Capitals W,1,0,3.1,0.4919105422329825,0.29545454545454547,0.393682543843764,0,0.5249226809222458,0.2204158859156684,2026-12-02 20:33:06 UTC,2026-12-02 20:33:06 UTC,2.616321236759646,2026-12-02 20:15:33 UTC,https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/canberra-capitals-w-v-bendigo-spirit-w-11237331,Pilot,0.25
