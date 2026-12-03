@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 22:48:59",
+  "generatedAt": "2026-12-04 06:45:41",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -8,9 +8,9 @@
       "model": "A-Leagues upcoming projections",
       "sport": "A-Leagues",
       "extension": "xlsx",
-      "modified": "2026-12-03 06:45:13",
-      "size": 8399,
-      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796240713-8399",
+      "modified": "2026-12-04 06:38:41",
+      "size": 11380,
+      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796326721-11380",
       "sheets": [
         "Projections"
       ],
@@ -35,7 +35,7 @@
         "Significant Lineup Change",
         "Venue"
       ],
-      "rowCount": 3,
+      "rowCount": 7,
       "rows": [
         {
           "Date": "2026-12-05T00:00:00",
@@ -52,9 +52,9 @@
           "Over 2.5 Fair": 1.87,
           "Under 2.5 Fair": 2.15,
           "Model": "TEAM",
-          "Lineup Status": "Previous",
+          "Lineup Status": "Provisional",
           "Lineup Coverage (H/A)": "100% / 100%",
-          "Significant Lineup Change": "No",
+          "Significant Lineup Change": "Yes",
           "Venue": "CommBank Stadium"
         },
         {
@@ -92,10 +92,90 @@
           "Over 2.5 Fair": 2.05,
           "Under 2.5 Fair": 1.95,
           "Model": "TEAM",
+          "Lineup Status": "Provisional/Previous",
+          "Lineup Coverage (H/A)": "99% / 100%",
+          "Significant Lineup Change": "Yes",
+          "Venue": "Allianz Stadium"
+        },
+        {
+          "Date": "2026-12-11T00:00:00",
+          "Start": "2026-12-11T08:40:00",
+          "Competition": "ALM",
+          "Round": "8",
+          "Home": "Adelaide United",
+          "Away": "Macarthur",
+          "Fair Home": 2.66,
+          "Fair Draw": 3.78,
+          "Fair Away": 2.78,
+          "Projected Score": "1.81 - 1.15",
+          "Projected Total": 2.97,
+          "Over 2.5 Fair": 1.76,
+          "Under 2.5 Fair": 2.32,
+          "Model": "TEAM",
           "Lineup Status": "Previous",
           "Lineup Coverage (H/A)": "100% / 100%",
           "Significant Lineup Change": "No",
-          "Venue": "Allianz Stadium"
+          "Venue": "Coopers Stadium"
+        },
+        {
+          "Date": "2026-12-11T00:00:00",
+          "Start": "2026-12-11T10:45:00",
+          "Competition": "ALM",
+          "Round": "8",
+          "Home": "Perth Glory",
+          "Away": "Melbourne City",
+          "Fair Home": 3.27,
+          "Fair Draw": 3.62,
+          "Fair Away": 2.39,
+          "Projected Score": "1.49 - 1.18",
+          "Projected Total": 2.66,
+          "Over 2.5 Fair": 2.01,
+          "Under 2.5 Fair": 1.99,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "HBF Park"
+        },
+        {
+          "Date": "2026-12-11T00:00:00",
+          "Start": "2026-12-11T05:50:00",
+          "Competition": "ALW",
+          "Round": "7",
+          "Home": "Adelaide United",
+          "Away": "Sydney",
+          "Fair Home": 2.91,
+          "Fair Draw": 3.66,
+          "Fair Away": 2.61,
+          "Projected Score": "1.29 - 1.18",
+          "Projected Total": 2.46,
+          "Over 2.5 Fair": 2.24,
+          "Under 2.5 Fair": 1.81,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "Coopers Stadium"
+        },
+        {
+          "Date": "2026-12-11T00:00:00",
+          "Start": "2026-12-11T08:00:00",
+          "Competition": "ALW",
+          "Round": "7",
+          "Home": "Western Sydney Wanderers",
+          "Away": "Newcastle Jets",
+          "Fair Home": 2.25,
+          "Fair Draw": 4.22,
+          "Fair Away": 3.13,
+          "Projected Score": "1.67 - 1.25",
+          "Projected Total": 2.92,
+          "Over 2.5 Fair": 1.79,
+          "Under 2.5 Fair": 2.26,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "Wanderers Football Park"
         }
       ]
     },
@@ -133,9 +213,9 @@
       "model": "International Netball upcoming projections",
       "sport": "International Netball",
       "extension": "csv",
-      "modified": "2026-12-03 06:47:42",
+      "modified": "2026-12-04 06:40:51",
       "size": 1940,
-      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796240862-1940",
+      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796326851-1940",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
