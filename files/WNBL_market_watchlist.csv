@@ -1,2 +1,2 @@
-League,Game_ID,Game_Date,Game,Home_Team,Away_Team,Bookmaker,Market,Market_Key,Selection,Side,Line,Price,Model_Probability,Market_Probability,Estimated_Probability,Push_Probability,Raw_EV,Expected_Return,Quote_Time_UTC,Observed_At_UTC,Minimum_Price,Forecast_Time_UTC,Source_URL
-WNBL,69eeda9f-7351-11f1-bda0-8f803db43451,2026-12-04,sydney flames at perth lynx,perth lynx,sydney flames,sportsbet,Full totals,totals,Under 172.5,2,172.5,1.83,0.6093298204479392,0.5,0.5546649102239696,0,0.11507357141972863,0.015036785709864331,2026-12-04 08:17:27 UTC,2026-12-04 08:17:27 UTC,1.856977034267579,2026-12-04 08:00:35 UTC,https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/perth-lynx-w-v-sydney-flames-w-11237332
+League,Status,Checked_At_UTC
+WNBL,NO_WATCHLIST_CANDIDATES,2026-12-04 20:27:55 UTC
