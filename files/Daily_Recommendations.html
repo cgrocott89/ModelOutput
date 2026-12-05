@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily recommendations · ModelOutput</title>
+<meta name="description" content="Next-round potential bets and raw model-rated prices, with quote times and exact selections.">
+<style>
+:root{--bg:#f3f6f8;--ink:#17202a;--muted:#5c6b7a;--line:#d7dee7;--blue:#1f6f8b;--soft:#e4f2f6;--gold:#996714}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}a{color:var(--blue)}main{max-width:1180px;margin:auto;padding:32px 24px 50px}
+.top{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:24px}.brand{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:var(--blue)}.back{font-size:14px;text-decoration:none}.hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 10px 30px #17202a06}
+h1{font-size:clamp(29px,4vw,44px);line-height:1.15;letter-spacing:-1.2px;margin:8px 0 12px}h2{font-size:22px;margin:0}h3{font-size:17px;margin:0}.sub,.muted{color:var(--muted)}.sub{margin:0}.asof{margin-top:18px;font-size:13px;color:var(--muted)}.stats{display:flex;gap:40px;border-top:1px solid var(--line);padding-top:18px;margin-top:20px}.stat strong{font-size:24px;display:block}.stat span{font-size:12px;color:var(--muted)}
+.sectionTitle{margin:30px 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}.sectionTitle p{margin:0;color:var(--muted);font-size:13px}.nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.nav a{padding:6px 12px;background:#fff;border:1px solid var(--line);border-radius:20px;text-decoration:none;font-size:13px}.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.pick{background:white;border:1px solid #9abcc9;border-top:4px solid var(--blue);border-radius:12px;padding:20px}.pick h3{font-size:19px;margin:10px 0 4px}.tag{display:inline-block;background:var(--soft);color:var(--blue);font-size:11px;padding:3px 8px;border-radius:5px;font-weight:700;text-transform:uppercase;letter-spacing:.4px}.tag.model{background:#fff3d8;color:var(--gold)}.pick .game{font-size:13px;color:var(--muted)}.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.prices strong{font-size:23px;display:block;white-space:nowrap}.prices span{font-size:11px;color:var(--muted);display:block}.time{font-size:12px;color:var(--muted);margin:8px 0 0}.note{font-size:12px;color:var(--gold);margin:9px 0 0}.empty{background:var(--soft);border-radius:10px;padding:18px;color:#365665;margin:0}
+.code{background:white;border:1px solid var(--line);border-radius:14px;margin:16px 0;overflow:hidden}.codeHead{padding:20px 22px;display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);align-items:center}.codeHead .muted{font-size:13px;margin:2px 0 0}.codeNote{font-size:12px;color:var(--muted);margin:0;padding:12px 22px;background:#fafcfd}.fixture{display:grid;grid-template-columns:145px minmax(200px,1fr) minmax(270px,1fr);gap:15px;padding:18px 22px;border-bottom:1px solid #e9edf2;align-items:center}.fixture:last-child{border:0}.when{font-size:12px;color:var(--muted)}.fixture h3{font-size:15px}.ratings{display:flex;flex-wrap:wrap;gap:8px 18px}.rating{font-size:12px;max-width:180px}.rating span{display:block;color:var(--muted);font-size:11px}.rating strong{font-size:19px}.line{font-size:12px;color:var(--muted);margin-top:4px}.pending{font-size:13px;color:var(--muted)}.status{font-size:11px;color:var(--muted);text-align:right}.other{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-top:24px}.other summary{cursor:pointer;font-weight:600}.other ul{padding-left:20px;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding-top:18px;margin-top:28px;font-size:12px;color:var(--muted)}.footer a{margin-right:14px}.noscript{padding:25px;background:white}
+@media(max-width:700px){main{padding:18px 14px 32px}.top{margin-bottom:16px}.hero{padding:23px 20px}.stats{gap:26px}.fixture{grid-template-columns:1fr;gap:8px;padding:16px 18px}.when{font-size:11px}.ratings{gap:18px}.codeHead{padding:17px 18px}.codeNote{padding:10px 18px}.sectionTitle{display:block}.sectionTitle p{margin-top:5px}.prices strong{font-size:21px}.pick{padding:18px}.status{max-width:110px}.back{font-size:12px}}
+</style></head><body><main>
+<div class="top"><span class="brand">ModelOutput</span><a class="back" href="../index.html">← All model outputs</a></div>
+<header class="hero"><span class="brand">Next-round briefing</span><h1>Daily recommendations</h1><p class="sub">Potential bets and the prices the models rate them.</p><div class="asof" id="asof"></div><div class="stats"><div class="stat"><strong id="pickCount">—</strong><span>current-price selections</span></div><div class="stat"><strong id="codeCount">—</strong><span>codes with upcoming fixtures</span></div><div class="stat"><strong>Sydney</strong><span>all displayed times</span></div></div></header>
+<div class="sectionTitle"><h2>Potential bets</h2><p>Exact selection and line · check the price before placing</p></div><div id="picks" class="picks"></div>
+<nav class="nav" id="nav" aria-label="Next-round codes"></nav><div class="sectionTitle"><h2>Next-round model prices</h2><p>Use these to check the market</p></div><div id="groups"></div><div id="other"></div>
+<footer class="footer"><p id="pricingNote"></p><p>Ratings apply to the exact market and line. Known model availability flags are shown with the selection. Started events and expired quotes are removed automatically while this page is open.</p><a href="Daily_Recommendations.txt">Chat briefing text</a><a href="../data/daily-recommendations.json">Download briefing data</a></footer>
+<noscript><div class="noscript">Enable JavaScript for current-price expiry and next-round filtering. <a href="Daily_Recommendations.txt">Read the timestamped text briefing</a>.</div></noscript>
+</main><script id="daily-data" type="application/json">
+{
+  "generatedUnix": 1796489517.3861351,
+  "generatedSydney": "06 Dec 2026, 03:51 AM AEDT",
+  "status": "OK",
+  "groups": [
+    {
+      "code": "NBL",
+      "round": "Next fixtures | 06 Dec to 12 Dec",
+      "status": "Rated fixtures",
+      "note": "",
+      "fixtures": [
+        {
+          "id": "/matches/melbourne-united-v-brisbane-bullets-men-06-12-2026",
+          "title": "melbourne united v brisbane bullets",
+          "startUnix": 1796529600,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796489516.3861351,
+          "fresh": false,
+          "ratings": [],
+          "note": "Forecast refresh needed",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "/matches/sydney-kings-v-perth-wildcats-men-06-12-2026",
+          "title": "sydney kings v perth wildcats",
+          "startUnix": 1796536800,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796536800,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "sydney kings",
+              "market": "Result",
+              "ratedPrice": 1.776426408474
+            },
+            {
+              "selection": "perth wildcats",
+              "market": "Result",
+              "ratedPrice": 2.287952070004
+            }
+          ],
+          "note": "",
+          "line": -2.32499014362,
+          "total": 192.534883106772
+        },
+        {
+          "id": "/matches/cairns-taipans-v-adelaide-36ers-men-09-12-2026",
+          "title": "cairns taipans v adelaide 36ers",
+          "startUnix": 1796805000,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796618311,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "cairns taipans",
+              "market": "Result",
+              "ratedPrice": 1.974034986288
+            },
+            {
+              "selection": "adelaide 36ers",
+              "market": "Result",
+              "ratedPrice": 2.02665716743
+            }
+          ],
+          "note": "",
+          "line": -0.2419848690842,
+          "total": 188.459895965126
+        },
+        {
+          "id": "/matches/illawarra-hawks-v-tasmania-jackjumpers-men-10-12-2026",
+          "title": "illawarra hawks v tasmania jackjumpers",
+          "startUnix": 1796891400,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796618311,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "illawarra hawks",
+              "market": "Result",
+              "ratedPrice": 2.161253144482
+            },
+            {
+              "selection": "tasmania jackjumpers",
+              "market": "Result",
+              "ratedPrice": 1.861138680013
+            }
+          ],
+          "note": "",
+          "line": 1.37458562087,
+          "total": 192.016365444927
+        },
+        {
+          "id": "/matches/nz-breakers-v-sydney-kings-men-11-12-2026",
+          "title": "new zealand breakers v sydney kings",
+          "startUnix": 1796970600,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796618311,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "new zealand breakers",
+              "market": "Result",
+              "ratedPrice": 2.161725248905
+            },
+            {
+              "selection": "sydney kings",
+              "market": "Result",
+              "ratedPrice": 1.860788728611
+            }
+          ],
+          "note": "",
+          "line": 1.378319895844,
+          "total": 188.586514431265
+        },
+        {
+          "id": "/matches/cairns-taipans-v-brisbane-bullets-men-12-12-2026",
+          "title": "cairns taipans v brisbane bullets",
+          "startUnix": 1797057000,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796489516.3861351,
+          "fresh": false,
+          "ratings": [],
+          "note": "Forecast refresh needed",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "/matches/melbourne-united-v-tasmania-jackjumpers-men-12-12-2026",
+          "title": "melbourne united v tasmania jackjumpers",
+          "startUnix": 1797064200,
+          "timeKnown": true,
+          "forecastUnix": 1796488711,
+          "expiresUnix": 1796489516.3861351,
+          "fresh": false,
+          "ratings": [],
+          "note": "Forecast refresh needed",
+          "line": null,
+          "total": null
+        }
+      ],
+      "picks": [
+        {
+          "code": "NBL",
+          "game": "sydney kings v perth wildcats",
+          "selection": "Perth Wildcats",
+          "market": "Full h2h",
+          "offeredPrice": 2.52,
+          "modelRatedPrice": 2.287952070004,
+          "minimumPrice": 2.36,
+          "conservativeMinimumPrice": 2.528073052212,
+          "bookmaker": "sportsbet",
+          "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-nbl/perth-wildcats-at-sydney-kings-11228539",
+          "quoteUnix": 1796488726,
+          "forecastUnix": 1796488711,
+          "startUnix": 1796536800,
+          "expiresUnix": 1796495926,
+          "edge": 0.1014216744478,
+          "modelOnly": true,
+          "note": "Raw-model opportunity; below the formal blended threshold.",
+          "overtimeNote": ""
+        }
+      ]
+    },
+    {
+      "code": "WNBL",
+      "round": "Next fixtures | 06 Dec to 12 Dec",
+      "status": "Rated fixtures",
+      "note": "",
+      "fixtures": [
+        {
+          "id": "69f6220c-7351-11f1-a233-e13a036a9b18",
+          "title": "southside flyers v uc capitals",
+          "startUnix": 1796522400,
+          "timeKnown": true,
+          "forecastUnix": 1796487806,
+          "expiresUnix": 1796522400,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "southside flyers",
+              "market": "Result",
+              "ratedPrice": 1.719650053098
+            },
+            {
+              "selection": "uc capitals",
+              "market": "Result",
+              "ratedPrice": 2.389564269042
+            }
+          ],
+          "note": "",
+          "line": -3.133951001512,
+          "total": 161.647274985013
+        },
+        {
+          "id": "69eee7b5-7351-11f1-afe6-c3a42ee0317e",
+          "title": "geelong venom v tasmania jewels",
+          "startUnix": 1796529600,
+          "timeKnown": true,
+          "forecastUnix": 1796487670,
+          "expiresUnix": 1796529600,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "geelong venom",
+              "market": "Result",
+              "ratedPrice": 1.788447323635
+            },
+            {
+              "selection": "tasmania jewels",
+              "market": "Result",
+              "ratedPrice": 2.268315548831
+            }
+          ],
+          "note": "",
+          "line": -2.266305280517,
+          "total": 164.052745847975
+        },
+        {
+          "id": "69ec9c69-7351-11f1-8359-4560d9157454",
+          "title": "bendigo spirit v perth lynx",
+          "startUnix": 1796716800,
+          "timeKnown": true,
+          "forecastUnix": 1796487943,
+          "expiresUnix": 1796617543,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "bendigo spirit",
+              "market": "Result",
+              "ratedPrice": 1.856663199779
+            },
+            {
+              "selection": "perth lynx",
+              "market": "Result",
+              "ratedPrice": 2.167319899183
+            }
+          ],
+          "note": "",
+          "line": -1.475977284918,
+          "total": 166.274752096518
+        },
+        {
+          "id": "69f4e922-7351-11f1-94df-d37f1cdc791d",
+          "title": "uc capitals v adelaide lightning",
+          "startUnix": 1796968800,
+          "timeKnown": true,
+          "forecastUnix": 1796488215,
+          "expiresUnix": 1796617815,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "uc capitals",
+              "market": "Result",
+              "ratedPrice": 2.467215782315
+            },
+            {
+              "selection": "adelaide lightning",
+              "market": "Result",
+              "ratedPrice": 1.681563006651
+            }
+          ],
+          "note": "",
+          "line": 3.64943839567,
+          "total": 160.791656365188
+        },
+        {
+          "id": "69f15d4c-7351-11f1-8f89-49feadbf0ca0",
+          "title": "townsville fire v southside flyers",
+          "startUnix": 1796976000,
+          "timeKnown": true,
+          "forecastUnix": 1796488079,
+          "expiresUnix": 1796617679,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "townsville fire",
+              "market": "Result",
+              "ratedPrice": 1.111877139682
+            },
+            {
+              "selection": "southside flyers",
+              "market": "Result",
+              "ratedPrice": 9.938376533758
+            }
+          ],
+          "note": "",
+          "line": -19.465055588718,
+          "total": 161.541706796787
+        },
+        {
+          "id": "69f43fcf-7351-11f1-b73b-0b8369d93cc9",
+          "title": "bendigo spirit v geelong venom",
+          "startUnix": 1797048000,
+          "timeKnown": true,
+          "forecastUnix": 1796488351,
+          "expiresUnix": 1796617951,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "bendigo spirit",
+              "market": "Result",
+              "ratedPrice": 1.342262805958
+            },
+            {
+              "selection": "geelong venom",
+              "market": "Result",
+              "ratedPrice": 3.921731437342
+            }
+          ],
+          "note": "",
+          "line": -10.034967863088,
+          "total": 158.164545746151
+        }
+      ],
+      "picks": [
+        {
+          "code": "WNBL",
+          "game": "southside flyers v uc capitals",
+          "selection": "Southside Flyers W",
+          "market": "Full h2h",
+          "offeredPrice": 2.1,
+          "modelRatedPrice": 1.719650053098,
+          "minimumPrice": 1.78,
+          "conservativeMinimumPrice": 2.013679287316,
+          "bookmaker": "sportsbet",
+          "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
+          "quoteUnix": 1796488736,
+          "forecastUnix": 1796487806,
+          "startUnix": 1796522400,
+          "expiresUnix": 1796495936,
+          "edge": 0.2211786905227,
+          "modelOnly": true,
+          "note": "Model-only: approval gate remains closed.",
+          "overtimeNote": ""
+        }
+      ]
+    },
+    {
+      "code": "A-League Men",
+      "round": "Round 7 - remaining games",
+      "status": "Rated fixtures",
+      "note": "",
+      "fixtures": [
+        {
+          "id": "4prc0dnk8b8o97ai98it46ec4",
+          "title": "Wellington Phoenix v Adelaide United",
+          "startUnix": 1796522400,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796522400,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Wellington Phoenix",
+              "market": "Result",
+              "ratedPrice": 2.80480377208
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 3.691682252917
+            },
+            {
+              "selection": "Adelaide United",
+              "market": "Result",
+              "ratedPrice": 2.683918162907
+            }
+          ],
+          "note": "",
+          "line": null,
+          "total": 2.836230076675
+        },
+        {
+          "id": "4qh0u4jsrncn0dom9xy8577dg",
+          "title": "Sydney v Melbourne Victory",
+          "startUnix": 1796536800,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796536800,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Sydney",
+              "market": "Result",
+              "ratedPrice": 2.776080730266
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 3.511298491683
+            },
+            {
+              "selection": "Melbourne Victory",
+              "market": "Result",
+              "ratedPrice": 2.817020433413
+            }
+          ],
+          "note": "Provisional lineups",
+          "line": null,
+          "total": 2.622060771893
+        }
+      ],
+      "picks": []
+    },
+    {
+      "code": "A-League Women",
+      "round": "Round 7 - remaining games",
+      "status": "Rated fixtures",
+      "note": "",
+      "fixtures": [
+        {
+          "id": "at5jir14b6lzh4vxztr251zbo",
+          "title": "Adelaide United v Sydney",
+          "startUnix": 1796968200,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796542726,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Adelaide United",
+              "market": "Result",
+              "ratedPrice": 2.908825674501
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 3.659562733807
+            },
+            {
+              "selection": "Sydney",
+              "market": "Result",
+              "ratedPrice": 2.611225367764
+            }
+          ],
+          "note": "",
+          "line": null,
+          "total": 2.463835818985
+        },
+        {
+          "id": "atgogjj3qwbayp97j3i30clxw",
+          "title": "Western Sydney Wanderers v Newcastle Jets",
+          "startUnix": 1796976000,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796542726,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Western Sydney Wanderers",
+              "market": "Result",
+              "ratedPrice": 2.254711898161
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 4.216263343223
+            },
+            {
+              "selection": "Newcastle Jets",
+              "market": "Result",
+              "ratedPrice": 3.131777168946
+            }
+          ],
+          "note": "",
+          "line": null,
+          "total": 2.918040818719
+        },
+        {
+          "id": "atrxb0s1ghyssfi4j2vlgunf8",
+          "title": "Canberra United v Wellington Phoenix",
+          "startUnix": 1797055200,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796542726,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Canberra United",
+              "market": "Result",
+              "ratedPrice": 2.610443199839
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 3.983287367001
+            },
+            {
+              "selection": "Wellington Phoenix",
+              "market": "Result",
+              "ratedPrice": 2.733178641396
+            }
+          ],
+          "note": "",
+          "line": null,
+          "total": 2.715738319579
+        },
+        {
+          "id": "au3lsgwzr7q83z99dt5om70us",
+          "title": "Perth Glory v Melbourne City",
+          "startUnix": 1797066000,
+          "timeKnown": true,
+          "forecastUnix": 1796413126,
+          "expiresUnix": 1796542726,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Perth Glory",
+              "market": "Result",
+              "ratedPrice": 4.499434376192
+            },
+            {
+              "selection": "Draw",
+              "market": "Result",
+              "ratedPrice": 4.094819657594
+            },
+            {
+              "selection": "Melbourne City",
+              "market": "Result",
+              "ratedPrice": 1.87427778317
+            }
+          ],
+          "note": "",
+          "line": null,
+          "total": 2.577890903326
+        }
+      ],
+      "picks": []
+    },
+    {
+      "code": "Greyhounds",
+      "round": "Next race day | 06 Dec",
+      "status": "Rated fixtures",
+      "note": "One model-rated runner per race to price-check. Recheck the field before betting.",
+      "fixtures": [
+        {
+          "id": "Capalaba 1",
+          "title": "Capalaba R1",
+          "startUnix": 1796521320,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796521320,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 7 - DODGEM NITRO",
+              "market": "Win",
+              "ratedPrice": 2.250568568787
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 2",
+          "title": "Capalaba R2",
+          "startUnix": 1796522820,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796522820,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 1 - THAT ONE NIGHT",
+              "market": "Win",
+              "ratedPrice": 1.475248530625
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 3",
+          "title": "Capalaba R3",
+          "startUnix": 1796523720,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796523720,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 1 - USHUAIA",
+              "market": "Win",
+              "ratedPrice": 2.461224976683
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 4",
+          "title": "Capalaba R4",
+          "startUnix": 1796524800,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796524800,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 6 - OUR GIRL STELLA",
+              "market": "Win",
+              "ratedPrice": 2.49924493659
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 5",
+          "title": "Capalaba R5",
+          "startUnix": 1796526060,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796526060,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 8 - RAIN ABOUT",
+              "market": "Win",
+              "ratedPrice": 2.581851713319
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 6",
+          "title": "Capalaba R6",
+          "startUnix": 1796527020,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796527020,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 1 - ROGUE BANDIT",
+              "market": "Win",
+              "ratedPrice": 2.339653221733
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 7",
+          "title": "Capalaba R7",
+          "startUnix": 1796528520,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796528520,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 7 - WALTER WANTED",
+              "market": "Win",
+              "ratedPrice": 1.952456404837
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        },
+        {
+          "id": "Capalaba 8",
+          "title": "Capalaba R8",
+          "startUnix": 1796529480,
+          "timeKnown": true,
+          "forecastUnix": 1796422165,
+          "expiresUnix": 1796529480,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "Box 7 - READY FOR THIS",
+              "market": "Win",
+              "ratedPrice": 1.484652001226
+            }
+          ],
+          "note": "Confirm scratchings",
+          "line": null,
+          "total": null
+        }
+      ],
+      "picks": []
+    },
+    {
+      "code": "AFL",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "AFLW",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "NRL",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "NRLW",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "SSN",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "Super Rugby",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "International Netball",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "RLWC Men",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "RLWC Women",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "NZNBL",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "ANZ",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "CBA",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "JBL",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    },
+    {
+      "code": "KBL",
+      "round": "Awaiting next published fixtures",
+      "status": "No upcoming published games",
+      "note": "",
+      "fixtures": [],
+      "picks": []
+    }
+  ],
+  "picks": [
+    {
+      "code": "WNBL",
+      "game": "southside flyers v uc capitals",
+      "selection": "Southside Flyers W",
+      "market": "Full h2h",
+      "offeredPrice": 2.1,
+      "modelRatedPrice": 1.719650053098,
+      "minimumPrice": 1.78,
+      "conservativeMinimumPrice": 2.013679287316,
+      "bookmaker": "sportsbet",
+      "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
+      "quoteUnix": 1796488736,
+      "forecastUnix": 1796487806,
+      "startUnix": 1796522400,
+      "expiresUnix": 1796495936,
+      "edge": 0.2211786905227,
+      "modelOnly": true,
+      "note": "Model-only: approval gate remains closed.",
+      "overtimeNote": ""
+    },
+    {
+      "code": "NBL",
+      "game": "sydney kings v perth wildcats",
+      "selection": "Perth Wildcats",
+      "market": "Full h2h",
+      "offeredPrice": 2.52,
+      "modelRatedPrice": 2.287952070004,
+      "minimumPrice": 2.36,
+      "conservativeMinimumPrice": 2.528073052212,
+      "bookmaker": "sportsbet",
+      "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-nbl/perth-wildcats-at-sydney-kings-11228539",
+      "quoteUnix": 1796488726,
+      "forecastUnix": 1796488711,
+      "startUnix": 1796536800,
+      "expiresUnix": 1796495926,
+      "edge": 0.1014216744478,
+      "modelOnly": true,
+      "note": "Raw-model opportunity; below the formal blended threshold.",
+      "overtimeNote": ""
+    }
+  ],
+  "pricingNote": "Potential bets require a 3% raw-model edge at the exact quoted line. Model-rated prices use raw probabilities, not the bookmaker blend. Formal recommendation thresholds and approval gates remain unchanged."
+}
+</script><script>
+"use strict";
+const report=JSON.parse(document.getElementById("daily-data").textContent);
+const arr=x=>Array.isArray(x)?x:[];
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+const money=x=>Number.isFinite(Number(x))&&Number(x)>0?"$"+Number(x).toFixed(2):"—";
+const date=(t,clock=true)=>new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Sydney",weekday:"short",day:"numeric",month:"short",...(clock?{hour:"numeric",minute:"2-digit"}:{})}).format(new Date(t*1000));
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+function render(){
+ const now=Date.now()/1000;
+ document.getElementById("asof").textContent="Updated "+report.generatedSydney+" · prices carry their own observation times";
+ document.getElementById("pricingNote").textContent=report.pricingNote||"Recommendations unavailable. Check the model outputs for source status.";
+ const picks=arr(report.picks).filter(p=>p.expiresUnix>now&&p.startUnix>now);
+ const pickRoot=document.getElementById("picks");pickRoot.replaceChildren();
+ document.getElementById("pickCount").textContent=picks.length;
+ if(!picks.length)pickRoot.append(el("p","empty",report.status==="OK"?"No fresh price-qualified selections right now. Check the model-rated prices below; this is not a forced-pick list.":"The briefing is awaiting a successful data refresh."));
+ picks.forEach(p=>{
+  const card=el("article","pick");card.append(el("span","tag"+(p.modelOnly?" model":""),p.code+(p.modelOnly?" · model-only":" · potential")));
+  card.append(el("h3","",p.selection),el("div","game",p.game+" · "+p.market),el("p","time",date(p.startUnix)));
+  const prices=el("div","prices");[["Available",p.offeredPrice],["Model-rated",p.modelRatedPrice],["Minimum",p.minimumPrice]].forEach(([label,value])=>{const col=el("div");col.append(el("span","",label),el("strong","",money(value)));prices.append(col);});card.append(prices);
+  const link=el("a","",p.bookmaker+" · check price");try{const url=new URL(p.sourceUrl);if(url.protocol==="https:"){link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";}}catch{}card.append(link);
+  card.append(el("p","time","Price observed "+date(p.quoteUnix)+" · model "+date(p.forecastUnix)));
+  if(p.note)card.append(el("p","note",p.note));if(p.overtimeNote)card.append(el("p","note",p.overtimeNote));pickRoot.append(card);
+ });
+ const groups=arr(report.groups).map(g=>({...g,fixtures:arr(g.fixtures).filter(f=>f.startUnix>now)}));
+ const active=groups.filter(g=>g.fixtures.length),inactive=groups.filter(g=>!g.fixtures.length);
+ document.getElementById("codeCount").textContent=active.length;
+ const nav=document.getElementById("nav"),root=document.getElementById("groups");nav.replaceChildren();root.replaceChildren();
+ active.forEach(g=>{
+  const anchor=el("a","",g.code);anchor.href="#"+slug(g.code);nav.append(anchor);
+  const section=el("section","code");section.id=slug(g.code);const head=el("div","codeHead"),title=el("div");title.append(el("h2","",g.code),el("p","muted",g.round));head.append(title,el("span","status",g.fixtures.length+" upcoming · published coverage"));section.append(head);
+  if(g.note)section.append(el("p","codeNote",g.note));
+  g.fixtures.forEach(f=>{
+   const row=el("article","fixture");row.append(el("div","when",date(f.startUnix,f.timeKnown)+(f.timeKnown?"":" · time TBC")));
+   const id=el("div");id.append(el("h3","",f.title));const fresh=f.fresh&&f.expiresUnix>now;
+   if(fresh&&(Number.isFinite(f.line)||Number.isFinite(f.total)))id.append(el("div","line",[Number.isFinite(f.line)?"Home line "+(f.line>0?"+":"")+f.line.toFixed(1):"",Number.isFinite(f.total)?"Total "+f.total.toFixed(1):""].filter(Boolean).join(" · ")));
+   if(fresh&&f.note)id.append(el("div","line",f.note));row.append(id);
+   const rates=el("div","ratings");if(fresh&&arr(f.ratings).length)arr(f.ratings).forEach(r=>{const chip=el("div","rating");chip.append(el("span","",r.selection+(r.market==="Win"?" · win":"")),el("strong","",money(r.ratedPrice)));rates.append(chip);});else rates.append(el("span","pending",fresh?"No rated betting price · point forecast only":"Forecast refresh needed"));row.append(rates);section.append(row);
+  });root.append(section);
+ });
+ const other=document.getElementById("other");other.replaceChildren();if(inactive.length){const details=el("details","other");details.append(el("summary","","Other codes · "+inactive.length+" awaiting upcoming published fixtures"));const list=el("ul");inactive.forEach(g=>list.append(el("li","",g.code+" — "+(g.status==="No upcoming published games"?"no upcoming games in the current published forecasts":g.status))));details.append(list);other.append(details);}
+}
+render();setInterval(render,60000);
+</script></body></html>
