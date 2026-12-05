@@ -1,6 +1,6 @@
 {
-  "generatedUnix": 1796501692.822499,
-  "generatedSydney": "06 Dec 2026, 07:14 AM AEDT",
+  "generatedUnix": 1796502636.7607291,
+  "generatedSydney": "06 Dec 2026, 07:30 AM AEDT",
   "status": "OK",
   "groups": [
     {
@@ -15,12 +15,23 @@
           "startUnix": 1796529600,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796501691.822499,
-          "fresh": false,
-          "ratings": [],
-          "note": "Forecast refresh needed",
-          "line": null,
-          "total": null
+          "expiresUnix": 1796529600,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "melbourne united",
+              "market": "Result",
+              "ratedPrice": 1.424882872518
+            },
+            {
+              "selection": "brisbane bullets",
+              "market": "Result",
+              "ratedPrice": 3.353589811877
+            }
+          ],
+          "note": "Availability review - conditional model lineup",
+          "line": -7.773896511618,
+          "total": 190.989399517152
         },
         {
           "id": "/matches/sydney-kings-v-perth-wildcats-men-06-12-2026",
@@ -124,12 +135,23 @@
           "startUnix": 1797057000,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796501691.822499,
-          "fresh": false,
-          "ratings": [],
-          "note": "Forecast refresh needed",
-          "line": null,
-          "total": null
+          "expiresUnix": 1796618311,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "cairns taipans",
+              "market": "Result",
+              "ratedPrice": 1.737511771558
+            },
+            {
+              "selection": "brisbane bullets",
+              "market": "Result",
+              "ratedPrice": 2.355910561112
+            }
+          ],
+          "note": "Availability review - conditional model lineup",
+          "line": -2.795998512785,
+          "total": 190.540720710205
         },
         {
           "id": "/matches/melbourne-united-v-tasmania-jackjumpers-men-12-12-2026",
@@ -137,12 +159,23 @@
           "startUnix": 1797064200,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796501691.822499,
-          "fresh": false,
-          "ratings": [],
-          "note": "Forecast refresh needed",
-          "line": null,
-          "total": null
+          "expiresUnix": 1796618311,
+          "fresh": true,
+          "ratings": [
+            {
+              "selection": "melbourne united",
+              "market": "Result",
+              "ratedPrice": 1.725682085268
+            },
+            {
+              "selection": "tasmania jackjumpers",
+              "market": "Result",
+              "ratedPrice": 2.378013899337
+            }
+          ],
+          "note": "Availability review - conditional model lineup",
+          "line": -2.943961429163,
+          "total": 187.487897618777
         }
       ],
       "picks": []
@@ -238,10 +271,10 @@
           "conservativeMinimumPrice": 1.882122478237,
           "bookmaker": "sportsbet",
           "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
-          "quoteUnix": 1796501441,
+          "quoteUnix": 1796502635,
           "forecastUnix": 1796501299,
           "startUnix": 1796522400,
-          "expiresUnix": 1796508641,
+          "expiresUnix": 1796509835,
           "edge": 0.08795147823251,
           "modelOnly": true,
           "note": "Model-only: approval gate remains closed.",
@@ -258,10 +291,10 @@
           "conservativeMinimumPrice": 2.096842836313,
           "bookmaker": "sportsbet",
           "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/geelong-united-w-v-tasmania-jewels-11237830",
-          "quoteUnix": 1796501442,
+          "quoteUnix": 1796502636,
           "forecastUnix": 1796501162,
           "startUnix": 1796529600,
-          "expiresUnix": 1796508642,
+          "expiresUnix": 1796509836,
           "edge": 0.0401275699203,
           "modelOnly": true,
           "note": "Model-only: approval gate remains closed.",
@@ -747,10 +780,10 @@
       "conservativeMinimumPrice": 1.882122478237,
       "bookmaker": "sportsbet",
       "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
-      "quoteUnix": 1796501441,
+      "quoteUnix": 1796502635,
       "forecastUnix": 1796501299,
       "startUnix": 1796522400,
-      "expiresUnix": 1796508641,
+      "expiresUnix": 1796509835,
       "edge": 0.08795147823251,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
@@ -767,10 +800,10 @@
       "conservativeMinimumPrice": 2.096842836313,
       "bookmaker": "sportsbet",
       "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/geelong-united-w-v-tasmania-jewels-11237830",
-      "quoteUnix": 1796501442,
+      "quoteUnix": 1796502636,
       "forecastUnix": 1796501162,
       "startUnix": 1796529600,
-      "expiresUnix": 1796508642,
+      "expiresUnix": 1796509836,
       "edge": 0.0401275699203,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
