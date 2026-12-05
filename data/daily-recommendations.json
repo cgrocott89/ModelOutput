@@ -1,6 +1,6 @@
 {
-  "generatedUnix": 1796489517.3861351,
-  "generatedSydney": "06 Dec 2026, 03:51 AM AEDT",
+  "generatedUnix": 1796501692.822499,
+  "generatedSydney": "06 Dec 2026, 07:14 AM AEDT",
   "status": "OK",
   "groups": [
     {
@@ -15,7 +15,7 @@
           "startUnix": 1796529600,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796489516.3861351,
+          "expiresUnix": 1796501691.822499,
           "fresh": false,
           "ratings": [],
           "note": "Forecast refresh needed",
@@ -124,7 +124,7 @@
           "startUnix": 1797057000,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796489516.3861351,
+          "expiresUnix": 1796501691.822499,
           "fresh": false,
           "ratings": [],
           "note": "Forecast refresh needed",
@@ -137,7 +137,7 @@
           "startUnix": 1797064200,
           "timeKnown": true,
           "forecastUnix": 1796488711,
-          "expiresUnix": 1796489516.3861351,
+          "expiresUnix": 1796501691.822499,
           "fresh": false,
           "ratings": [],
           "note": "Forecast refresh needed",
@@ -145,32 +145,11 @@
           "total": null
         }
       ],
-      "picks": [
-        {
-          "code": "NBL",
-          "game": "sydney kings v perth wildcats",
-          "selection": "Perth Wildcats",
-          "market": "Full h2h",
-          "offeredPrice": 2.52,
-          "modelRatedPrice": 2.287952070004,
-          "minimumPrice": 2.36,
-          "conservativeMinimumPrice": 2.528073052212,
-          "bookmaker": "sportsbet",
-          "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-nbl/perth-wildcats-at-sydney-kings-11228539",
-          "quoteUnix": 1796488726,
-          "forecastUnix": 1796488711,
-          "startUnix": 1796536800,
-          "expiresUnix": 1796495926,
-          "edge": 0.1014216744478,
-          "modelOnly": true,
-          "note": "Raw-model opportunity; below the formal blended threshold.",
-          "overtimeNote": ""
-        }
-      ]
+      "picks": []
     },
     {
       "code": "WNBL",
-      "round": "Next fixtures | 06 Dec to 12 Dec",
+      "round": "Next fixtures | 06 Dec to 08 Dec",
       "status": "Rated fixtures",
       "note": "",
       "fixtures": [
@@ -179,7 +158,7 @@
           "title": "southside flyers v uc capitals",
           "startUnix": 1796522400,
           "timeKnown": true,
-          "forecastUnix": 1796487806,
+          "forecastUnix": 1796501299,
           "expiresUnix": 1796522400,
           "fresh": true,
           "ratings": [
@@ -203,7 +182,7 @@
           "title": "geelong venom v tasmania jewels",
           "startUnix": 1796529600,
           "timeKnown": true,
-          "forecastUnix": 1796487670,
+          "forecastUnix": 1796501162,
           "expiresUnix": 1796529600,
           "fresh": true,
           "ratings": [
@@ -227,8 +206,8 @@
           "title": "bendigo spirit v perth lynx",
           "startUnix": 1796716800,
           "timeKnown": true,
-          "forecastUnix": 1796487943,
-          "expiresUnix": 1796617543,
+          "forecastUnix": 1796501435,
+          "expiresUnix": 1796631035,
           "fresh": true,
           "ratings": [
             {
@@ -245,97 +224,45 @@
           "note": "",
           "line": -1.475977284918,
           "total": 166.274752096518
-        },
-        {
-          "id": "69f4e922-7351-11f1-94df-d37f1cdc791d",
-          "title": "uc capitals v adelaide lightning",
-          "startUnix": 1796968800,
-          "timeKnown": true,
-          "forecastUnix": 1796488215,
-          "expiresUnix": 1796617815,
-          "fresh": true,
-          "ratings": [
-            {
-              "selection": "uc capitals",
-              "market": "Result",
-              "ratedPrice": 2.467215782315
-            },
-            {
-              "selection": "adelaide lightning",
-              "market": "Result",
-              "ratedPrice": 1.681563006651
-            }
-          ],
-          "note": "",
-          "line": 3.64943839567,
-          "total": 160.791656365188
-        },
-        {
-          "id": "69f15d4c-7351-11f1-8f89-49feadbf0ca0",
-          "title": "townsville fire v southside flyers",
-          "startUnix": 1796976000,
-          "timeKnown": true,
-          "forecastUnix": 1796488079,
-          "expiresUnix": 1796617679,
-          "fresh": true,
-          "ratings": [
-            {
-              "selection": "townsville fire",
-              "market": "Result",
-              "ratedPrice": 1.111877139682
-            },
-            {
-              "selection": "southside flyers",
-              "market": "Result",
-              "ratedPrice": 9.938376533758
-            }
-          ],
-          "note": "",
-          "line": -19.465055588718,
-          "total": 161.541706796787
-        },
-        {
-          "id": "69f43fcf-7351-11f1-b73b-0b8369d93cc9",
-          "title": "bendigo spirit v geelong venom",
-          "startUnix": 1797048000,
-          "timeKnown": true,
-          "forecastUnix": 1796488351,
-          "expiresUnix": 1796617951,
-          "fresh": true,
-          "ratings": [
-            {
-              "selection": "bendigo spirit",
-              "market": "Result",
-              "ratedPrice": 1.342262805958
-            },
-            {
-              "selection": "geelong venom",
-              "market": "Result",
-              "ratedPrice": 3.921731437342
-            }
-          ],
-          "note": "",
-          "line": -10.034967863088,
-          "total": 158.164545746151
         }
       ],
       "picks": [
         {
           "code": "WNBL",
           "game": "southside flyers v uc capitals",
-          "selection": "Southside Flyers W",
-          "market": "Full h2h",
-          "offeredPrice": 2.1,
-          "modelRatedPrice": 1.719650053098,
-          "minimumPrice": 1.78,
-          "conservativeMinimumPrice": 2.013679287316,
+          "selection": "Under 166.5",
+          "market": "Full totals",
+          "offeredPrice": 1.83,
+          "modelRatedPrice": 1.682060309319,
+          "minimumPrice": 1.74,
+          "conservativeMinimumPrice": 1.882122478237,
           "bookmaker": "sportsbet",
           "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
-          "quoteUnix": 1796488736,
-          "forecastUnix": 1796487806,
+          "quoteUnix": 1796501441,
+          "forecastUnix": 1796501299,
           "startUnix": 1796522400,
-          "expiresUnix": 1796495936,
-          "edge": 0.2211786905227,
+          "expiresUnix": 1796508641,
+          "edge": 0.08795147823251,
+          "modelOnly": true,
+          "note": "Model-only: approval gate remains closed.",
+          "overtimeNote": "Totals include a heuristic overtime allowance."
+        },
+        {
+          "code": "WNBL",
+          "game": "geelong venom v tasmania jewels",
+          "selection": "Geelong United W -1.5",
+          "market": "Full spreads",
+          "offeredPrice": 2,
+          "modelRatedPrice": 1.922841060884,
+          "minimumPrice": 1.99,
+          "conservativeMinimumPrice": 2.096842836313,
+          "bookmaker": "sportsbet",
+          "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/geelong-united-w-v-tasmania-jewels-11237830",
+          "quoteUnix": 1796501442,
+          "forecastUnix": 1796501162,
+          "startUnix": 1796529600,
+          "expiresUnix": 1796508642,
+          "edge": 0.0401275699203,
           "modelOnly": true,
           "note": "Model-only: approval gate remains closed.",
           "overtimeNote": ""
@@ -812,41 +739,41 @@
     {
       "code": "WNBL",
       "game": "southside flyers v uc capitals",
-      "selection": "Southside Flyers W",
-      "market": "Full h2h",
-      "offeredPrice": 2.1,
-      "modelRatedPrice": 1.719650053098,
-      "minimumPrice": 1.78,
-      "conservativeMinimumPrice": 2.013679287316,
+      "selection": "Under 166.5",
+      "market": "Full totals",
+      "offeredPrice": 1.83,
+      "modelRatedPrice": 1.682060309319,
+      "minimumPrice": 1.74,
+      "conservativeMinimumPrice": 1.882122478237,
       "bookmaker": "sportsbet",
       "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/southside-flyers-w-v-canberra-capitals-w-11248719",
-      "quoteUnix": 1796488736,
-      "forecastUnix": 1796487806,
+      "quoteUnix": 1796501441,
+      "forecastUnix": 1796501299,
       "startUnix": 1796522400,
-      "expiresUnix": 1796495936,
-      "edge": 0.2211786905227,
+      "expiresUnix": 1796508641,
+      "edge": 0.08795147823251,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "Totals include a heuristic overtime allowance."
     },
     {
-      "code": "NBL",
-      "game": "sydney kings v perth wildcats",
-      "selection": "Perth Wildcats",
-      "market": "Full h2h",
-      "offeredPrice": 2.52,
-      "modelRatedPrice": 2.287952070004,
-      "minimumPrice": 2.36,
-      "conservativeMinimumPrice": 2.528073052212,
+      "code": "WNBL",
+      "game": "geelong venom v tasmania jewels",
+      "selection": "Geelong United W -1.5",
+      "market": "Full spreads",
+      "offeredPrice": 2,
+      "modelRatedPrice": 1.922841060884,
+      "minimumPrice": 1.99,
+      "conservativeMinimumPrice": 2.096842836313,
       "bookmaker": "sportsbet",
-      "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-nbl/perth-wildcats-at-sydney-kings-11228539",
-      "quoteUnix": 1796488726,
-      "forecastUnix": 1796488711,
-      "startUnix": 1796536800,
-      "expiresUnix": 1796495926,
-      "edge": 0.1014216744478,
+      "sourceUrl": "https://www.sportsbet.com.au/betting/basketball-aus-other/australian-wnbl/geelong-united-w-v-tasmania-jewels-11237830",
+      "quoteUnix": 1796501442,
+      "forecastUnix": 1796501162,
+      "startUnix": 1796529600,
+      "expiresUnix": 1796508642,
+      "edge": 0.0401275699203,
       "modelOnly": true,
-      "note": "Raw-model opportunity; below the formal blended threshold.",
+      "note": "Model-only: approval gate remains closed.",
       "overtimeNote": ""
     }
   ],
