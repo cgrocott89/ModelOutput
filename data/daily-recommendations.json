@@ -1,5 +1,5 @@
 {
-  "generatedUnix": 1796515498.8228281,
+  "generatedUnix": 1796515498.822828,
   "generatedSydney": "06 Dec 2026, 11:04 AM AEDT",
   "status": "OK",
   "groups": [
@@ -93,7 +93,10 @@
       "edge": 0.1014216744478,
       "modelOnly": true,
       "note": "Raw-model opportunity; below the formal blended threshold.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.43707209303482114,
+      "marketImpliedProbability": 0.3968253968253968,
+      "winEdgePP": 4.024669620942434
     },
     {
       "code": "WNBL",
@@ -113,7 +116,10 @@
       "edge": 0.04361217319872,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": "Totals include a heuristic overtime allowance."
+      "overtimeNote": "Totals include a heuristic overtime allowance.",
+      "modelWinProbability": 0.5492695648413222,
+      "marketImpliedProbability": 0.5263157894736842,
+      "winEdgePP": 2.2953775367637985
     },
     {
       "code": "WNBL",
@@ -133,7 +139,10 @@
       "edge": 0.0401275699203,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.5200637849600859,
+      "marketImpliedProbability": 0.5,
+      "winEdgePP": 2.0063784960085873
     }
   ],
   "comparisons": [
@@ -155,7 +164,10 @@
       "edge": 0.1014216744478,
       "modelOnly": true,
       "note": "Raw-model opportunity; below the formal blended threshold.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.43707209303482114,
+      "marketImpliedProbability": 0.3968253968253968,
+      "winEdgePP": 4.024669620942434
     },
     {
       "code": "NBL",
@@ -175,7 +187,10 @@
       "edge": 0.06190848897411,
       "modelOnly": true,
       "note": "Raw-model opportunity; below the formal blended threshold.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.5588992047231605,
+      "marketImpliedProbability": 0.5263157894736842,
+      "winEdgePP": 3.2583415249476277
     },
     {
       "code": "WNBL",
@@ -195,7 +210,10 @@
       "edge": 0.04361217319872,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": "Totals include a heuristic overtime allowance."
+      "overtimeNote": "Totals include a heuristic overtime allowance.",
+      "modelWinProbability": 0.5492695648413222,
+      "marketImpliedProbability": 0.5263157894736842,
+      "winEdgePP": 2.2953775367637985
     },
     {
       "code": "WNBL",
@@ -215,7 +233,10 @@
       "edge": 0.0401275699203,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.5200637849600859,
+      "marketImpliedProbability": 0.5,
+      "winEdgePP": 2.0063784960085873
     },
     {
       "code": "WNBL",
@@ -235,7 +256,10 @@
       "edge": 0.02323393919184,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.559144229066535,
+      "marketImpliedProbability": 0.5464480874316939,
+      "winEdgePP": 1.2696141634841118
     },
     {
       "code": "WNBL",
@@ -255,7 +279,10 @@
       "edge": 0.0002034989043318,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.5815136621538032,
+      "marketImpliedProbability": 0.5813953488372093,
+      "winEdgePP": 0.011831331659384325
     },
     {
       "code": "WNBL",
@@ -275,7 +302,10 @@
       "edge": -0.006827870943274,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": ""
+      "overtimeNote": "",
+      "modelWinProbability": 0.5427170104135944,
+      "marketImpliedProbability": 0.5464480874316939,
+      "winEdgePP": -0.37310770180994934
     },
     {
       "code": "WNBL",
@@ -295,8 +325,11 @@
       "edge": -0.03855620053037,
       "modelOnly": true,
       "note": "Model-only: approval gate remains closed.",
-      "overtimeNote": "Totals include a heuristic overtime allowance."
+      "overtimeNote": "Totals include a heuristic overtime allowance.",
+      "modelWinProbability": 0.5060230523525497,
+      "marketImpliedProbability": 0.5263157894736842,
+      "winEdgePP": -2.029273712113444
     }
   ],
-  "pricingNote": "Potential bets require a 3% raw-model edge at the exact quoted line. Model-rated prices use raw probabilities, not the bookmaker blend. Formal recommendation thresholds and approval gates remain unchanged."
+  "pricingNote": "Win probability edge = model win probability minus 1/offered odds, in percentage points (pp), conditional on no push. Potential-bet qualification and minimum prices retain the existing 3% expected-return threshold. Formal gates remain unchanged."
 }
