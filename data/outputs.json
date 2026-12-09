@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 03:44:43",
+  "generatedAt": "2026-12-09 19:03:51",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -8,9 +8,9 @@
       "model": "A-Leagues upcoming projections",
       "sport": "A-Leagues",
       "extension": "xlsx",
-      "modified": "2026-12-08 07:28:05",
-      "size": 15686,
-      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796675285-15686",
+      "modified": "2026-12-09 07:27:58",
+      "size": 15681,
+      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1796761678-15681",
       "sheets": [
         "Projections"
       ],
@@ -285,9 +285,9 @@
       "model": "International Netball upcoming projections",
       "sport": "International Netball",
       "extension": "csv",
-      "modified": "2026-12-08 07:31:03",
+      "modified": "2026-12-09 19:01:08",
       "size": 288,
-      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796675463-288",
+      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1796803268-288",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -32205,9 +32205,9 @@
       "model": "WNBL full game odds",
       "sport": "WNBL",
       "extension": "csv",
-      "modified": "2026-12-09 03:33:56",
+      "modified": "2026-12-09 07:30:39",
       "size": 82,
-      "fileUrl": "/files/WNBL_full_game_odds.csv?v=1796747636-82",
+      "fileUrl": "/files/WNBL_full_game_odds.csv?v=1796761839-82",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -32220,7 +32220,7 @@
         {
           "League": "WNBL",
           "Status": "NO_FRESH_MATCHED_QUOTES",
-          "Checked_At_UTC": "2026-12-08 16:33:20 UTC"
+          "Checked_At_UTC": "2026-12-08 20:30:02 UTC"
         }
       ]
     },
@@ -32230,9 +32230,9 @@
       "model": "WNBL market recommendations",
       "sport": "WNBL",
       "extension": "csv",
-      "modified": "2026-12-09 03:33:56",
+      "modified": "2026-12-09 07:30:39",
       "size": 82,
-      "fileUrl": "/files/WNBL_market_recommendations.csv?v=1796747636-82",
+      "fileUrl": "/files/WNBL_market_recommendations.csv?v=1796761839-82",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -32245,7 +32245,7 @@
         {
           "League": "WNBL",
           "Status": "NO_FRESH_MATCHED_QUOTES",
-          "Checked_At_UTC": "2026-12-08 16:33:20 UTC"
+          "Checked_At_UTC": "2026-12-08 20:30:02 UTC"
         }
       ]
     },
@@ -32255,9 +32255,9 @@
       "model": "WNBL market watchlist",
       "sport": "WNBL",
       "extension": "csv",
-      "modified": "2026-12-09 03:33:56",
+      "modified": "2026-12-09 07:30:39",
       "size": 82,
-      "fileUrl": "/files/WNBL_market_watchlist.csv?v=1796747636-82",
+      "fileUrl": "/files/WNBL_market_watchlist.csv?v=1796761839-82",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -32270,7 +32270,7 @@
         {
           "League": "WNBL",
           "Status": "NO_WATCHLIST_CANDIDATES",
-          "Checked_At_UTC": "2026-12-08 16:33:20 UTC"
+          "Checked_At_UTC": "2026-12-08 20:30:02 UTC"
         }
       ]
     },
@@ -32280,9 +32280,9 @@
       "model": "WNBL upcoming projections",
       "sport": "WNBL",
       "extension": "csv",
-      "modified": "2026-12-09 03:33:56",
-      "size": 3976,
-      "fileUrl": "/files/WNBL_upcoming_projections.csv?v=1796747636-3976",
+      "modified": "2026-12-09 07:30:39",
+      "size": 4351,
+      "fileUrl": "/files/WNBL_upcoming_projections.csv?v=1796761839-4351",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -32304,7 +32304,7 @@
         "Injury Status",
         "Total Forecast Status"
       ],
-      "rowCount": 6,
+      "rowCount": 5,
       "rows": [
         {
           "Date": "2026-12-11",
@@ -32314,11 +32314,11 @@
           "Projected Home Line": -18.7,
           "Projected Total": 162,
           "Projected Score": "90.3 - 71.7",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
+          "Q1_Home_Line": -6.4,
+          "Q1_Total": 42.8,
+          "H1_Home_Line": -12.2,
+          "H1_Total": 83.9,
+          "Period_Input_Status": "CURRENT",
           "Line SD": 15.2,
           "Total SD": 17,
           "Lineup Coverage": "Not available",
@@ -32333,11 +32333,11 @@
           "Projected Home Line": 5.4,
           "Projected Total": 161.3,
           "Projected Score": "77.9 - 83.3",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
+          "Q1_Home_Line": 1.7,
+          "Q1_Total": 42.6,
+          "H1_Home_Line": 3.7,
+          "H1_Total": 83.5,
+          "Period_Input_Status": "CURRENT",
           "Line SD": 15.2,
           "Total SD": 17,
           "Lineup Coverage": "Not available",
@@ -32352,11 +32352,11 @@
           "Projected Home Line": -10,
           "Projected Total": 158.7,
           "Projected Score": "84.3 - 74.3",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
+          "Q1_Home_Line": -4.9,
+          "Q1_Total": 41.9,
+          "H1_Home_Line": -8.5,
+          "H1_Total": 82.2,
+          "Period_Input_Status": "CURRENT",
           "Line SD": 15.2,
           "Total SD": 17,
           "Lineup Coverage": "Not available",
@@ -32371,11 +32371,11 @@
           "Projected Home Line": -10,
           "Projected Total": 172.8,
           "Projected Score": "91.4 - 81.4",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
+          "Q1_Home_Line": -3.5,
+          "Q1_Total": 45.6,
+          "H1_Home_Line": -5.8,
+          "H1_Total": 89.5,
+          "Period_Input_Status": "CURRENT",
           "Line SD": 15.2,
           "Total SD": 17,
           "Lineup Coverage": "Not available",
@@ -32390,30 +32390,11 @@
           "Projected Home Line": 1.9,
           "Projected Total": 162.2,
           "Projected Score": "80.1 - 82",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
-          "Line SD": 15.2,
-          "Total SD": 17,
-          "Lineup Coverage": "Not available",
-          "Injury Status": "resolved",
-          "Total Forecast Status": "Cold start"
-        },
-        {
-          "Date": "2026-12-15",
-          "Start": "2026-12-15 07:00 PM AEDT",
-          "Home": "uc capitals",
-          "Away": "sydney flames",
-          "Projected Home Line": 9.2,
-          "Projected Total": 162.7,
-          "Projected Score": "76.8 - 86",
-          "Q1_Home_Line": null,
-          "Q1_Total": null,
-          "H1_Home_Line": null,
-          "H1_Total": null,
-          "Period_Input_Status": "STALE_WITHHELD",
+          "Q1_Home_Line": 1.9,
+          "Q1_Total": 42.8,
+          "H1_Home_Line": 4.5,
+          "H1_Total": 84,
+          "Period_Input_Status": "CURRENT",
           "Line SD": 15.2,
           "Total SD": 17,
           "Lineup Coverage": "Not available",
@@ -32428,8 +32409,8 @@
       "model": "Upcoming Projections",
       "sport": "ALW",
       "extension": "csv",
-      "modified": "2026-12-08 07:28:05",
-      "size": 15686,
+      "modified": "2026-12-09 07:27:58",
+      "size": 15681,
       "fileUrl": "/files/ALW_upcoming_projections.csv",
       "sheets": [],
       "defaultSheet": "",
