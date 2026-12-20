@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 14:39:40",
+  "generatedAt": "2026-12-20 14:40:04",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -21513,7 +21513,8 @@
         "Adjacent Vacancies",
         "Runner Confidence",
         "Field Status",
-        "Scratched"
+        "Scratched",
+        "Coverage"
       ],
       "rowCount": 284,
       "rows": [
@@ -21554,7 +21555,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21593,7 +21595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21632,7 +21635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21671,7 +21675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21710,7 +21715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21749,7 +21755,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21788,7 +21795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21827,7 +21835,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21866,7 +21875,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21905,7 +21915,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21944,7 +21955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -21983,7 +21995,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22022,7 +22035,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22061,7 +22075,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22100,7 +22115,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22139,7 +22155,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22178,7 +22195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22217,7 +22235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22256,7 +22275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22295,7 +22315,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22334,7 +22355,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22373,7 +22395,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22412,7 +22435,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22451,7 +22475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22490,7 +22515,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22529,7 +22555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22568,7 +22595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22607,7 +22635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22646,7 +22675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22685,7 +22715,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22724,7 +22755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22763,7 +22795,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22802,7 +22835,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22841,7 +22875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22880,7 +22915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22919,7 +22955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22958,7 +22995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -22997,7 +23035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23036,7 +23075,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23075,7 +23115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23114,7 +23155,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23153,7 +23195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23192,7 +23235,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23231,7 +23275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23270,7 +23315,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23309,7 +23355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23348,7 +23395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23387,7 +23435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23426,7 +23475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23465,7 +23515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23504,7 +23555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23543,7 +23595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23582,7 +23635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23621,7 +23675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23660,7 +23715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23699,7 +23755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23738,7 +23795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23777,7 +23835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23816,7 +23875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23855,7 +23915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23894,7 +23955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23933,7 +23995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -23972,7 +24035,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24011,7 +24075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24050,7 +24115,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24089,7 +24155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24128,7 +24195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24167,7 +24235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24206,7 +24275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24245,7 +24315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24284,7 +24355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24323,7 +24395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24362,7 +24435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24401,7 +24475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24440,7 +24515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24479,7 +24555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24518,7 +24595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24557,7 +24635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24596,7 +24675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24635,7 +24715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24674,7 +24755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24713,7 +24795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24752,7 +24835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24791,7 +24875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24830,7 +24915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24869,7 +24955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24908,7 +24995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "BEND_PRIOR",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24947,7 +25035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -24986,7 +25075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25025,7 +25115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25064,7 +25155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25103,7 +25195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25142,7 +25235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25181,7 +25275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25220,7 +25315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "BEND_PRIOR",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25259,7 +25355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25298,7 +25395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25337,7 +25435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25376,7 +25475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25415,7 +25515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25454,7 +25555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25493,7 +25595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25532,7 +25635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25571,7 +25675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25610,7 +25715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25649,7 +25755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25688,7 +25795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25727,7 +25835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25766,7 +25875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25805,7 +25915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25844,7 +25955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25883,7 +25995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25922,7 +26035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -25961,7 +26075,8 @@
           "Adjacent Vacancies": 2,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26000,7 +26115,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26039,7 +26155,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26078,7 +26195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26117,7 +26235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26156,7 +26275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26195,7 +26315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26234,7 +26355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26273,7 +26395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26312,7 +26435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26351,7 +26475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26390,7 +26515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26429,7 +26555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-20",
@@ -26468,7 +26595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26507,7 +26635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26546,7 +26675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26585,7 +26715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26624,7 +26755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26663,7 +26795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26702,7 +26835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26741,7 +26875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26780,7 +26915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26819,7 +26955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26858,7 +26995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26897,7 +27035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26936,7 +27075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -26975,7 +27115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27014,7 +27155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27053,7 +27195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27092,7 +27235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27131,7 +27275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27170,7 +27315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27209,7 +27355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27248,7 +27395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27287,7 +27435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27326,7 +27475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27365,7 +27515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27404,7 +27555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27443,7 +27595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27482,7 +27635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27521,7 +27675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27560,7 +27715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27599,7 +27755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27638,7 +27795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27677,7 +27835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27716,7 +27875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27755,7 +27915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27794,7 +27955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27833,7 +27995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27872,7 +28035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27911,7 +28075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27950,7 +28115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -27989,7 +28155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28028,7 +28195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28067,7 +28235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28106,7 +28275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28145,7 +28315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28184,7 +28355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28223,7 +28395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28262,7 +28435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28301,7 +28475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28340,7 +28515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28379,7 +28555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28418,7 +28595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28457,7 +28635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28496,7 +28675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28535,7 +28715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28574,7 +28755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28613,7 +28795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28652,7 +28835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28691,7 +28875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28730,7 +28915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28769,7 +28955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28808,7 +28995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28847,7 +29035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28886,7 +29075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28925,7 +29115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-21",
@@ -28964,7 +29155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29003,7 +29195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29042,7 +29235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29081,7 +29275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29120,7 +29315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29159,7 +29355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29198,7 +29395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29237,7 +29435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29276,7 +29475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29315,7 +29515,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29354,7 +29555,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29393,7 +29595,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29432,7 +29635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29471,7 +29675,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29510,7 +29715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29549,7 +29755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29588,7 +29795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29627,7 +29835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29666,7 +29875,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29705,7 +29915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29744,7 +29955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29783,7 +29995,8 @@
           "Adjacent Vacancies": 1,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29822,7 +30035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29861,7 +30075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29900,7 +30115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29939,7 +30155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -29978,7 +30195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30017,7 +30235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30056,7 +30275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30095,7 +30315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30134,7 +30355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30173,7 +30395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30212,7 +30435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30251,7 +30475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30290,7 +30515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30329,7 +30555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30368,7 +30595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30407,7 +30635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30446,7 +30675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30485,7 +30715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30524,7 +30755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30563,7 +30795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30602,7 +30835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30641,7 +30875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30680,7 +30915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30719,7 +30955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30758,7 +30995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30797,7 +31035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30836,7 +31075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30875,7 +31115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30914,7 +31155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30953,7 +31195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -30992,7 +31235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31031,7 +31275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31070,7 +31315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31109,7 +31355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31148,7 +31395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31187,7 +31435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31226,7 +31475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31265,7 +31515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31304,7 +31555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31343,7 +31595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31382,7 +31635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31421,7 +31675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31460,7 +31715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31499,7 +31755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31538,7 +31795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31577,7 +31835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31616,7 +31875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31655,7 +31915,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31694,7 +31955,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31733,7 +31995,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31772,7 +32035,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31811,7 +32075,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31850,7 +32115,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31889,7 +32155,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31928,7 +32195,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -31967,7 +32235,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32006,7 +32275,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32045,7 +32315,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32084,7 +32355,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32123,7 +32395,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32162,7 +32435,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32201,7 +32475,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32240,7 +32515,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32279,7 +32555,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32318,7 +32595,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32357,7 +32635,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32396,7 +32675,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32435,7 +32715,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "ESTABLISHED",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32474,7 +32755,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32513,7 +32795,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "COLD_START",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32552,7 +32835,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         },
         {
           "Date": "2026-12-22",
@@ -32591,7 +32875,8 @@
           "Adjacent Vacancies": 0,
           "Runner Confidence": "HIGH",
           "Field Status": "PROVISIONAL_OR_FINAL",
-          "Scratched": false
+          "Scratched": false,
+          "Coverage": "Partial coverage; some races or meetings withheld: capa_20261220, qst_20261220, qst_20261221"
         }
       ]
     },
