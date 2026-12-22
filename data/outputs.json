@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 03:02:35",
+  "generatedAt": "2026-12-23 03:08:10",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -8,9 +8,9 @@
       "model": "A-Leagues upcoming projections",
       "sport": "A-Leagues",
       "extension": "xlsx",
-      "modified": "2026-12-22 03:07:42",
-      "size": 13410,
-      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1797869262-13410",
+      "modified": "2026-12-23 03:08:06",
+      "size": 14946,
+      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1797955686-14946",
       "sheets": [
         "Projections"
       ],
@@ -35,7 +35,7 @@
         "Significant Lineup Change",
         "Venue"
       ],
-      "rowCount": 9,
+      "rowCount": 11,
       "rows": [
         {
           "Date": "2026-12-26T00:00:00",
@@ -138,6 +138,26 @@
           "Venue": "AAMI Park"
         },
         {
+          "Date": "2026-12-30T00:00:00",
+          "Start": "2026-12-30T08:40:00",
+          "Competition": "ALM",
+          "Round": "10",
+          "Home": "Brisbane Roar",
+          "Away": "Perth Glory",
+          "Fair Home": 2.7,
+          "Fair Draw": 3.54,
+          "Fair Away": 2.88,
+          "Projected Score": "1.61 - 1.05",
+          "Projected Total": 2.66,
+          "Over 2.5 Fair": 2.02,
+          "Under 2.5 Fair": 1.98,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "Kayo Stadium"
+        },
+        {
           "Date": "2026-12-27T00:00:00",
           "Start": "2026-12-27T04:15:00",
           "Competition": "ALW",
@@ -216,6 +236,26 @@
           "Lineup Coverage (H/A)": "100% / 100%",
           "Significant Lineup Change": "No",
           "Venue": "AAMI Park"
+        },
+        {
+          "Date": "2026-12-30T00:00:00",
+          "Start": "2026-12-30T05:50:00",
+          "Competition": "ALW",
+          "Round": "9",
+          "Home": "Brisbane Roar",
+          "Away": "Perth Glory",
+          "Fair Home": 2.2,
+          "Fair Draw": 4.11,
+          "Fair Away": 3.3,
+          "Projected Score": "1.6 - 1.19",
+          "Projected Total": 2.79,
+          "Over 2.5 Fair": 1.89,
+          "Under 2.5 Fair": 2.12,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "Kayo Stadium"
         }
       ]
     },
@@ -42754,8 +42794,8 @@
       "model": "Upcoming Projections",
       "sport": "ALW",
       "extension": "csv",
-      "modified": "2026-12-22 03:07:42",
-      "size": 13410,
+      "modified": "2026-12-23 03:08:06",
+      "size": 14946,
       "fileUrl": "/files/ALW_upcoming_projections.csv",
       "sheets": [],
       "defaultSheet": "",
@@ -42779,7 +42819,7 @@
         "Significant Lineup Change",
         "Venue"
       ],
-      "rowCount": 4,
+      "rowCount": 5,
       "rows": [
         {
           "Date": "2026-12-27T00:00:00",
@@ -42860,6 +42900,26 @@
           "Lineup Coverage (H/A)": "100% / 100%",
           "Significant Lineup Change": "No",
           "Venue": "AAMI Park"
+        },
+        {
+          "Date": "2026-12-30T00:00:00",
+          "Start": "2026-12-30T05:50:00",
+          "Competition": "ALW",
+          "Round": "9",
+          "Home": "Brisbane Roar",
+          "Away": "Perth Glory",
+          "Fair Home": 2.2,
+          "Fair Draw": 4.11,
+          "Fair Away": 3.3,
+          "Projected Score": "1.6 - 1.19",
+          "Projected Total": 2.79,
+          "Over 2.5 Fair": 1.89,
+          "Under 2.5 Fair": 2.12,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "Kayo Stadium"
         }
       ]
     }
