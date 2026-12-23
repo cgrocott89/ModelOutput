@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 19:01:39",
+  "generatedAt": "2026-12-23 19:05:40",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -265,9 +265,9 @@
       "model": "International Netball upcoming projections",
       "sport": "International Netball",
       "extension": "csv",
-      "modified": "2026-12-23 19:01:32",
-      "size": 288,
-      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1798012892-288",
+      "modified": "2026-12-23 19:05:35",
+      "size": 5536,
+      "fileUrl": "/files/International_Netball_upcoming_projections.csv?v=1798013135-5536",
       "sheets": [],
       "defaultSheet": "",
       "columns": [
@@ -282,18 +282,78 @@
         "Prior Matches (H/A)",
         "Cold Start"
       ],
-      "rowCount": 1,
+      "rowCount": 6,
       "rows": [
         {
-          "Date": null,
-          "Start": null,
-          "Competition": "",
-          "Home": "",
-          "Away": "",
-          "Projected Home Line": null,
-          "Projected Total": null,
-          "Projected Score": "",
-          "Prior Matches (H/A)": "",
+          "Date": "2027-01-29",
+          "Start": "2027-01-29 03:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "South Africa",
+          "Away": "Malawi",
+          "Projected Home Line": -20.2,
+          "Projected Total": 107.5,
+          "Projected Score": "63.9 - 43.7",
+          "Prior Matches (H/A)": "44 / 30",
+          "Cold Start": "No"
+        },
+        {
+          "Date": "2027-01-31",
+          "Start": "2027-01-31 02:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "South Africa",
+          "Away": "Malawi",
+          "Projected Home Line": -20.2,
+          "Projected Total": 107.5,
+          "Projected Score": "63.9 - 43.7",
+          "Prior Matches (H/A)": "44 / 30",
+          "Cold Start": "No"
+        },
+        {
+          "Date": "2027-02-01",
+          "Start": "2027-02-01 00:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "South Africa",
+          "Away": "Malawi",
+          "Projected Home Line": -20.2,
+          "Projected Total": 107.5,
+          "Projected Score": "63.9 - 43.7",
+          "Prior Matches (H/A)": "44 / 30",
+          "Cold Start": "No"
+        },
+        {
+          "Date": "2027-02-07",
+          "Start": "2027-02-07 02:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "England",
+          "Away": "South Africa",
+          "Projected Home Line": -5.7,
+          "Projected Total": 112.2,
+          "Projected Score": "59 - 53.2",
+          "Prior Matches (H/A)": "68 / 44",
+          "Cold Start": "No"
+        },
+        {
+          "Date": "2027-02-08",
+          "Start": "2027-02-08 01:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "England",
+          "Away": "South Africa",
+          "Projected Home Line": -5.7,
+          "Projected Total": 112.2,
+          "Projected Score": "59 - 53.2",
+          "Prior Matches (H/A)": "68 / 44",
+          "Cold Start": "No"
+        },
+        {
+          "Date": "2027-02-11",
+          "Start": "2027-02-11 06:00:00 AEDT",
+          "Competition": "Friendly International",
+          "Home": "England",
+          "Away": "South Africa",
+          "Projected Home Line": -5.7,
+          "Projected Total": 112.2,
+          "Projected Score": "59 - 53.2",
+          "Prior Matches (H/A)": "68 / 44",
           "Cold Start": "No"
         }
       ]
