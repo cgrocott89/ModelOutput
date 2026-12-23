@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 22:26:06",
+  "generatedAt": "2026-12-24 03:04:55",
   "outputDir": "Published model outputs",
   "outputs": [
     {
@@ -8,9 +8,9 @@
       "model": "A-Leagues upcoming projections",
       "sport": "A-Leagues",
       "extension": "xlsx",
-      "modified": "2026-12-23 03:08:06",
-      "size": 14946,
-      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1797955686-14946",
+      "modified": "2026-12-24 03:04:52",
+      "size": 16345,
+      "fileUrl": "/files/A-Leagues_upcoming_projections.xlsx?v=1798041892-16345",
       "sheets": [
         "Projections"
       ],
@@ -35,7 +35,7 @@
         "Significant Lineup Change",
         "Venue"
       ],
-      "rowCount": 11,
+      "rowCount": 13,
       "rows": [
         {
           "Date": "2026-12-26T00:00:00",
@@ -158,6 +158,26 @@
           "Venue": "Kayo Stadium"
         },
         {
+          "Date": "2026-12-31T00:00:00",
+          "Start": "2026-12-31T08:00:00",
+          "Competition": "ALM",
+          "Round": "11",
+          "Home": "Central Coast Mariners",
+          "Away": "Melbourne City",
+          "Fair Home": 3,
+          "Fair Draw": 3.55,
+          "Fair Away": 2.6,
+          "Projected Score": "1.51 - 1.11",
+          "Projected Total": 2.62,
+          "Over 2.5 Fair": 2.05,
+          "Under 2.5 Fair": 1.95,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "polytec Stadium"
+        },
+        {
           "Date": "2026-12-27T00:00:00",
           "Start": "2026-12-27T04:15:00",
           "Competition": "ALW",
@@ -256,6 +276,26 @@
           "Lineup Coverage (H/A)": "100% / 100%",
           "Significant Lineup Change": "No",
           "Venue": "Kayo Stadium"
+        },
+        {
+          "Date": "2026-12-31T00:00:00",
+          "Start": "2026-12-31T05:15:00",
+          "Competition": "ALW",
+          "Round": "10",
+          "Home": "Central Coast Mariners",
+          "Away": "Melbourne City",
+          "Fair Home": 3.16,
+          "Fair Draw": 3.73,
+          "Fair Away": 2.41,
+          "Projected Score": "1.26 - 1.25",
+          "Projected Total": 2.51,
+          "Over 2.5 Fair": 2.18,
+          "Under 2.5 Fair": 1.85,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "polytec Stadium"
         }
       ]
     },
@@ -50055,8 +50095,8 @@
       "model": "Upcoming Projections",
       "sport": "ALW",
       "extension": "csv",
-      "modified": "2026-12-23 03:08:06",
-      "size": 14946,
+      "modified": "2026-12-24 03:04:52",
+      "size": 16345,
       "fileUrl": "/files/ALW_upcoming_projections.csv",
       "sheets": [],
       "defaultSheet": "",
@@ -50080,7 +50120,7 @@
         "Significant Lineup Change",
         "Venue"
       ],
-      "rowCount": 5,
+      "rowCount": 6,
       "rows": [
         {
           "Date": "2026-12-27T00:00:00",
@@ -50181,6 +50221,26 @@
           "Lineup Coverage (H/A)": "100% / 100%",
           "Significant Lineup Change": "No",
           "Venue": "Kayo Stadium"
+        },
+        {
+          "Date": "2026-12-31T00:00:00",
+          "Start": "2026-12-31T05:15:00",
+          "Competition": "ALW",
+          "Round": "10",
+          "Home": "Central Coast Mariners",
+          "Away": "Melbourne City",
+          "Fair Home": 3.16,
+          "Fair Draw": 3.73,
+          "Fair Away": 2.41,
+          "Projected Score": "1.26 - 1.25",
+          "Projected Total": 2.51,
+          "Over 2.5 Fair": 2.18,
+          "Under 2.5 Fair": 1.85,
+          "Model": "TEAM",
+          "Lineup Status": "Previous",
+          "Lineup Coverage (H/A)": "100% / 100%",
+          "Significant Lineup Change": "No",
+          "Venue": "polytec Stadium"
         }
       ]
     }
